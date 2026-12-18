@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:weightSum="1">
+
+    <TextView
+        android:id="@+id/tvTime1"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:layout_marginLeft="5dp"
+        android:layout_weight=".165"
+        android:background="#E43700"
+        android:maxLength="10"
+
+        android:padding="10dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:text=""
+        android:textColor="@color/black"
+        android:textSize="10sp"
+        android:textStyle="normal" />
+
+    <TextView
+        android:id="@+id/tvTime2"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:layout_marginLeft="2dp"
+        android:layout_weight=".165"
+        android:background="#00E49F"
+        android:padding="10dp"
+        android:text=""
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="@color/black"
+        android:textSize="10sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvTime3"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:layout_marginLeft="2dp"
+        android:layout_weight=".165"
+        android:background="#E8CDE3"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:padding="10dp"
+        android:text=""
+        android:textColor="@color/black"
+        android:textSize="10sp"
+        android:textStyle="normal" />
+
+    <TextView
+        android:id="@+id/tvTime4"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:layout_marginLeft="2dp"
+        android:layout_weight=".165"
+        android:background="#E43700"
+        android:padding="10dp"
+        android:text=""
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="@color/black"
+        android:textSize="10sp"
+        android:textStyle="normal" />
+
+    <TextView
+        android:id="@+id/tvTime5"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:layout_marginLeft="2dp"
+        android:layout_weight=".165"
+        android:background="#E9F407"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:padding="10dp"
+        android:text=""
+        android:textColor="@color/black"
+        android:textSize="10sp"
+        android:textStyle="normal" />
+
+    <TextView
+        android:id="@+id/tvTime6"
+        android:layout_width="0dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:layout_height="50dp"
+        android:layout_marginLeft="2dp"
+        android:layout_weight=".165"
+        android:background="#0ADFE9"
+        android:padding="10dp"
+        android:text=""
+        android:textColor="@color/black"
+        android:textSize="10sp"
+        android:textStyle="normal" />
+
+
+</LinearLayout>
